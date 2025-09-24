@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>with AI</name>
+   <tag>GenAI</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c35f42c7-0d92-433f-ba39-f4edd89f8b5d</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>a018c870-b3f4-41af-a6be-c1a5dfc45d47</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/url and texts</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>a018c870-b3f4-41af-a6be-c1a5dfc45d47</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>url</value>
+      <variableId>1ea4ade9-0f88-41a2-aa29-eb529bb0baca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>a018c870-b3f4-41af-a6be-c1a5dfc45d47</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>text</value>
+      <variableId>e0dde04a-2289-4cde-9344-ce38054c7d7a</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>1ea4ade9-0f88-41a2-aa29-eb529bb0baca</id>
+      <masked>false</masked>
+      <name>url</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>e0dde04a-2289-4cde-9344-ce38054c7d7a</id>
+      <masked>false</masked>
+      <name>text</name>
+   </variable>
+</TestCaseEntity>

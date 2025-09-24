@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_1</name>
+   <tag></tag>
+   <elementGuidId>9199123b-cb6d-4c2e-bb7b-3700f06e2beb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@id='button']/yt-icon/span/div)[11]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>yt-icon.scroll-button-icon.style-scope.yt-third-party-share-target-section-renderer > span.yt-icon-shape.style-scope.yt-icon.ytSpecIconShapeHost > div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Previous&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>da920915-1d1f-4663-bed1-81aa215a32fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;scroll-button-back&quot;)/button[@id=&quot;button&quot;]/yt-icon[@class=&quot;scroll-button-icon style-scope yt-third-party-share-target-section-renderer&quot;]/span[@class=&quot;yt-icon-shape style-scope yt-icon ytSpecIconShapeHost&quot;]/div[1]</value>
+      <webElementGuid>548a3e6e-b33d-42f0-af88-7927681087c6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//button[@id='button']/yt-icon/span/div)[11]</value>
+      <webElementGuid>beafaa4d-c30a-41c3-9430-a0143650f4e8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mix'])[1]/following::div[1]</value>
+      <webElementGuid>27458f6d-7cbb-499e-8944-ad86ececd669</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='LinkedIn'])[1]/following::div[3]</value>
+      <webElementGuid>9db79c07-8954-4309-a2d4-0962ca2f2810</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Copy'])[1]/preceding::div[6]</value>
+      <webElementGuid>2aeddc2b-e677-4a6c-a1c3-04d6518d5fab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search'])[3]/preceding::div[33]</value>
+      <webElementGuid>e9d29f80-b1a6-4f10-9761-9ae3e34e7504</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//yt-third-party-share-target-section-renderer/yt-icon-button/button/yt-icon/span/div</value>
+      <webElementGuid>aa8390ee-6cb8-4d20-9a5a-1d592bf99311</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

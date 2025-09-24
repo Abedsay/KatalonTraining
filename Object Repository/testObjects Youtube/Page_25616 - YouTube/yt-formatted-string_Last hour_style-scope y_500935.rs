@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>yt-formatted-string_Last hour_style-scope y_500935</name>
+   <tag></tag>
+   <elementGuidId>7eaf9779-1d13-4ee5-b8cd-b575cc9bd882</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//div[@id='label']/yt-formatted-string)[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Today&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>yt-formatted-string</value>
+      <webElementGuid>9afe0cd0-76cb-477a-a2ad-6a579631c141</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>style-scope ytd-search-filter-renderer</value>
+      <webElementGuid>2fd1607b-36ed-4455-a9e8-1354b18ec577</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Today</value>
+      <webElementGuid>ef730861-708c-4cb3-af00-a11ca5aaf80f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;options&quot;)/ytd-search-filter-group-renderer[@class=&quot;style-scope ytd-search-filter-options-dialog-renderer&quot;]/ytd-search-filter-renderer[@class=&quot;style-scope ytd-search-filter-group-renderer&quot;]/a[@id=&quot;endpoint&quot;]/div[@id=&quot;label&quot;]/yt-formatted-string[@class=&quot;style-scope ytd-search-filter-renderer&quot;]</value>
+      <webElementGuid>08376574-1cfc-4a6b-8646-3083614cafc8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//div[@id='label']/yt-formatted-string)[2]</value>
+      <webElementGuid>cf3f2acf-85e6-40b9-a52e-2ed73bda9fef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Last hour'])[1]/following::yt-formatted-string[1]</value>
+      <webElementGuid>4ca0f497-4456-4afc-aa36-44726b6eed2b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Upload date'])[1]/following::yt-formatted-string[2]</value>
+      <webElementGuid>0a64189c-7ce8-4896-88d5-3f1df6317e7f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='This week'])[1]/preceding::yt-formatted-string[1]</value>
+      <webElementGuid>d466b281-39da-4c6b-9139-819bd6093bbf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='This month'])[1]/preceding::yt-formatted-string[2]</value>
+      <webElementGuid>78f28df3-ad5c-49ac-80f9-c02116821e0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Today']/parent::*</value>
+      <webElementGuid>de6513e3-8558-4b01-ae82-ed02a0a1535d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-search-filter-renderer[2]/a/div/yt-formatted-string</value>
+      <webElementGuid>cc82958a-d9eb-492f-b705-b4efbacda6c4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//yt-formatted-string[(text() = 'Today' or . = 'Today')]</value>
+      <webElementGuid>90a9114f-93d4-42e6-beca-8b0265396d4a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

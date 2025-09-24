@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>yt-icon-button_Search_button</name>
+   <tag></tag>
+   <elementGuidId>f0af38c4-6879-4a12-ab9e-3d1ea08e8555</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//yt-icon-button[@id='button']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.yt-simple-endpoint.style-scope.ytd-topbar-menu-button-renderer > #button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytd-topbar-menu-button-renderer a</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>yt-icon-button</value>
+      <webElementGuid>e2d2e202-87dd-4dce-a015-0b432d3ed4e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>23976724-d352-4ea0-8907-c3a9bbaca431</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>style-scope ytd-topbar-menu-button-renderer style-default</value>
+      <webElementGuid>dc06d171-8253-47e8-87de-0f50c800ebe2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;end&quot;)/div[@id=&quot;buttons&quot;]/ytd-topbar-menu-button-renderer[@class=&quot;style-scope ytd-masthead style-default&quot;]/div[@id=&quot;button&quot;]/a[@class=&quot;yt-simple-endpoint style-scope ytd-topbar-menu-button-renderer&quot;]/yt-icon-button[@id=&quot;button&quot;]</value>
+      <webElementGuid>dc9a8299-f1b5-4282-933e-e1ba9c82ac52</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//yt-icon-button[@id='button']</value>
+      <webElementGuid>86c4e899-05d1-47ff-b6a1-bb00ec613ad2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='button']/a/yt-icon-button</value>
+      <webElementGuid>ae02bc8b-34ae-495f-9010-400608670aab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search'])[1]/following::yt-icon-button[1]</value>
+      <webElementGuid>e65c78f1-b254-4318-a548-de9893eb0a64</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Skip navigation'])[1]/following::yt-icon-button[2]</value>
+      <webElementGuid>2617fcc4-fc27-4f8c-b955-fe4fbe8fe005</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sign in'])[1]/preceding::yt-icon-button[1]</value>
+      <webElementGuid>70a096db-f426-4f77-a02a-7a2bbbe29551</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a/yt-icon-button</value>
+      <webElementGuid>c6c657dc-0c3c-419a-a8b8-9b7f0d7cd7d7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//yt-icon-button[@id = 'button']</value>
+      <webElementGuid>62f49fd6-db15-4523-b63d-2b2638b0b715</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

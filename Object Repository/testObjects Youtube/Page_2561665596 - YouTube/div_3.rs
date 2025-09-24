@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_3</name>
+   <tag></tag>
+   <elementGuidId>f5c53d0d-21e6-4b5e-bf52-3fa292ff3c00</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@id='button']/yt-icon/span/div)[10]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>yt-icon.style-scope.ytd-unified-share-panel-renderer > span.yt-icon-shape.style-scope.yt-icon.ytSpecIconShapeHost > div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Cancel&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0bc31caf-8a2f-4e98-9225-562c35d45eda</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;scrollable&quot;)/yt-icon-button[@id=&quot;close-button&quot;]/button[@id=&quot;button&quot;]/yt-icon[@class=&quot;style-scope ytd-unified-share-panel-renderer&quot;]/span[@class=&quot;yt-icon-shape style-scope yt-icon ytSpecIconShapeHost&quot;]/div[1]</value>
+      <webElementGuid>07e2353d-dba3-496d-9195-92071060907a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//button[@id='button']/yt-icon/span/div)[10]</value>
+      <webElementGuid>a40ac23a-d2c0-4202-b9f2-91da091b3556</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rating'])[1]/following::div[25]</value>
+      <webElementGuid>a819e678-2c87-47c2-8415-175a8d7c4234</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='View count'])[1]/following::div[27]</value>
+      <webElementGuid>7952e182-84e1-44be-9989-f91f38f0d053</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Share'])[4]/preceding::div[4]</value>
+      <webElementGuid>a9264f46-a4bb-4d15-b7ff-61632586f1ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='WhatsApp'])[1]/preceding::div[8]</value>
+      <webElementGuid>1f474da0-f2ee-4fea-b616-7180219a0933</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tp-yt-paper-dialog-scrollable/div/yt-icon-button/button/yt-icon/span/div</value>
+      <webElementGuid>1206d9cd-dac2-4aef-99e4-d08a30e3cda5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

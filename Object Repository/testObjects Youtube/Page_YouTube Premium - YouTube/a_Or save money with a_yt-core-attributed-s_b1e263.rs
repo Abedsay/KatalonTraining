@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Or save money with a_yt-core-attributed-s_b1e263</name>
+   <tag></tag>
+   <elementGuidId>7d0abdc5-edcd-4e96-a567-b130cff01960</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='contents']/yt-section-group-view-model/div/div[2]/lp-header-section-view-model/div/div[5]/span/span[2]/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.yt-core-attributed-string__link.yt-core-attributed-string__link--call-to-action-color</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;family or student plan&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>203091de-7210-41ba-91ac-f1f70045c1bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>yt-core-attributed-string__link yt-core-attributed-string__link--call-to-action-color</value>
+      <webElementGuid>cae7f058-2dc4-41f7-afb3-0ea23d342e7b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>4c873045-c908-47fe-a0f9-01fe16415121</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cac95c95-cc2f-4ede-ac52-b04155b233f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>javascript:void(0);</value>
+      <webElementGuid>09aa1773-d5d9-43c3-a2a0-9133a3a555e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>family or student plan</value>
+      <webElementGuid>dc29b1aa-4c14-4aab-a708-db0666cd4b9e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-browse[@class=&quot;style-scope ytd-page-manager&quot;]/ytd-two-column-browse-results-renderer[@class=&quot;style-scope ytd-browse grid grid-disabled&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-browse-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/yt-section-group-view-model[1]/div[@class=&quot;yt-lp-section-group-view-model&quot;]/div[@class=&quot;yt-lp-section-group-view-model__lp-section-group&quot;]/lp-header-section-view-model[1]/div[@class=&quot;lp-header-section-view-model&quot;]/div[@class=&quot;lp-header-section-view-model__lp-header-other-offers-info&quot;]/span[@class=&quot;yt-core-attributed-string yt-core-attributed-string--white-space-pre-wrap&quot;]/span[@class=&quot;yt-core-attributed-string--link-inherit-color&quot;]/a[@class=&quot;yt-core-attributed-string__link yt-core-attributed-string__link--call-to-action-color&quot;]</value>
+      <webElementGuid>88864734-6ff9-4b71-9622-f5add00e2b6a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='contents']/yt-section-group-view-model/div/div[2]/lp-header-section-view-model/div/div[5]/span/span[2]/a</value>
+      <webElementGuid>85319564-cb9a-432f-a748-0698a9089b40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'family or student plan')]</value>
+      <webElementGuid>21a41bb2-dd80-4fe8-b994-c411844aef30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Or save money with a'])[1]/following::a[1]</value>
+      <webElementGuid>bc7b4cba-b8b5-4beb-b5ec-d8197607f7ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='$0'])[1]/following::a[1]</value>
+      <webElementGuid>0ca0992c-230f-45d8-8598-357f1b54a0ad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='days before your trial ends.'])[1]/preceding::a[1]</value>
+      <webElementGuid>4b2fdb33-1c97-4051-b310-752572d2616c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='family or student plan']/parent::*</value>
+      <webElementGuid>67b03a9b-86d2-4ddc-8e99-dd75f3260d9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'javascript:void(0);')]</value>
+      <webElementGuid>6b458986-7bc5-42e5-ad04-b5a3e8c4248c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span[2]/a</value>
+      <webElementGuid>911e0473-a560-4933-ab73-18818efd7488</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'javascript:void(0);' and (text() = 'family or student plan' or . = 'family or student plan')]</value>
+      <webElementGuid>d3c36cd4-c82e-498b-ad96-b7fdac40deb3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

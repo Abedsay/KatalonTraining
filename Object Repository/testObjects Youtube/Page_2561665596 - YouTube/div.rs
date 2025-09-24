@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div</name>
+   <tag></tag>
+   <elementGuidId>5587e96d-d6ac-4835-b6ba-4505e43aad7d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@id='button']/yt-icon/span/div)[6]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>yt-icon.style-scope.ytd-menu-renderer > span.yt-icon-shape.style-scope.yt-icon.ytSpecIconShapeHost > div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytd-video-renderer >> internal:has-text=&quot;SHORTS SHORTS Now playing 17936575776080806 Chloopatra Chloopatra • • 760 views &quot;i >> internal:label=&quot;Action menu&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b856e5ca-a4e9-48d8-abcd-99fa9314b222</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-search[@class=&quot;style-scope ytd-page-manager&quot;]/div[@id=&quot;container&quot;]/ytd-two-column-search-results-renderer[@class=&quot;style-scope ytd-search&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-search-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-video-renderer[@class=&quot;style-scope ytd-item-section-renderer&quot;]/div[@id=&quot;dismissible&quot;]/div[@class=&quot;text-wrapper style-scope ytd-video-renderer&quot;]/div[@id=&quot;meta&quot;]/div[@id=&quot;title-wrapper&quot;]/div[@id=&quot;menu&quot;]/ytd-menu-renderer[@class=&quot;style-scope ytd-video-renderer&quot;]/yt-icon-button[@id=&quot;button&quot;]/button[@id=&quot;button&quot;]/yt-icon[@class=&quot;style-scope ytd-menu-renderer&quot;]/span[@class=&quot;yt-icon-shape style-scope yt-icon ytSpecIconShapeHost&quot;]/div[1]</value>
+      <webElementGuid>2c06d569-b5aa-44ab-bb08-6bbcad67c90e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//button[@id='button']/yt-icon/span/div)[6]</value>
+      <webElementGuid>5be1c535-41e0-401e-ad87-e7d8420b86aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Now playing'])[1]/following::div[9]</value>
+      <webElementGuid>4189611d-60e2-49cd-9d33-fcc5826eedf5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SHORTS'])[2]/following::div[9]</value>
+      <webElementGuid>21d8dce4-eb64-473c-bc54-d953760e0d30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Chloopatra'])[1]/preceding::div[3]</value>
+      <webElementGuid>62833196-86fa-40f9-b06c-078be7104f40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-menu-renderer/yt-icon-button/button/yt-icon/span/div</value>
+      <webElementGuid>c75372bd-8888-41c9-b304-27001fdb14be</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

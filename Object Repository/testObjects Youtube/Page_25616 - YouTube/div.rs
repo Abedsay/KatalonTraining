@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div</name>
+   <tag></tag>
+   <elementGuidId>d99c3f72-7bb7-46c0-bf54-431dd3fb0fb4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@id='button']/yt-icon/span/div)[6]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>yt-icon.style-scope.ytd-menu-renderer > span.yt-icon-shape.style-scope.yt-icon.ytSpecIconShapeHost > div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytd-video-renderer >> internal:has-text=&quot;0:07 0:07 Now playing Writing #25616 Writing Counting Writing Counting • • 13 vi&quot;i >> internal:label=&quot;Action menu&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>fff5baf7-b314-4617-9bc9-0398a94f5107</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-search[@class=&quot;style-scope ytd-page-manager&quot;]/div[@id=&quot;container&quot;]/ytd-two-column-search-results-renderer[@class=&quot;style-scope ytd-search&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-search-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-video-renderer[@class=&quot;style-scope ytd-item-section-renderer&quot;]/div[@id=&quot;dismissible&quot;]/div[@class=&quot;text-wrapper style-scope ytd-video-renderer&quot;]/div[@id=&quot;meta&quot;]/div[@id=&quot;title-wrapper&quot;]/div[@id=&quot;menu&quot;]/ytd-menu-renderer[@class=&quot;style-scope ytd-video-renderer&quot;]/yt-icon-button[@id=&quot;button&quot;]/button[@id=&quot;button&quot;]/yt-icon[@class=&quot;style-scope ytd-menu-renderer&quot;]/span[@class=&quot;yt-icon-shape style-scope yt-icon ytSpecIconShapeHost&quot;]/div[1]</value>
+      <webElementGuid>82960833-be7d-4ec3-8ea5-09387d11252e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//button[@id='button']/yt-icon/span/div)[6]</value>
+      <webElementGuid>fde409c6-ea9d-45d4-89fc-fc9743924dd6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Writing #25616'])[1]/following::div[4]</value>
+      <webElementGuid>e435a60f-61c7-4591-b6e0-7ee07c4d7b70</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Now playing'])[1]/following::div[9]</value>
+      <webElementGuid>c2e5ed8e-19f2-4ccd-b96b-06c6d1542d4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Writing Counting'])[1]/preceding::div[3]</value>
+      <webElementGuid>234e155b-3e7c-47c7-9a54-f0266013b237</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-menu-renderer/yt-icon-button/button/yt-icon/span/div</value>
+      <webElementGuid>41e6f342-3087-4ae4-8641-391af31e4493</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

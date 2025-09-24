@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>db cities</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>9f26e4c9-fd64-42aa-b859-af9745f335a7</dataFileGUID>
+   <dataSourceUrl>jdbc:mysql://localhost:3308/samplkatalon</dataSourceUrl>
+   <driver>DBData</driver>
+   <driverClassName>com.mysql.cj.jdbc.Driver</driverClassName>
+   <isInternalPath>false</isInternalPath>
+   <password></password>
+   <query>select city, expectedResult from cities</query>
+   <secureUserAccount>true</secureUserAccount>
+   <sheetName></sheetName>
+   <user>root</user>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

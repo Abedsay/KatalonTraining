@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>yt-formatted-string_Dark theme_label</name>
+   <tag></tag>
+   <elementGuidId>b9bf71c9-ffbb-42a2-8f9b-bd6864083df0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//yt-formatted-string[@id='label'])[11]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Light theme&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>yt-formatted-string</value>
+      <webElementGuid>6ace1a9d-b0ef-49b2-b752-d68075a90560</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>b3da0b69-f12b-4e3c-a723-845c6043ed90</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>style-scope ytd-compact-link-renderer</value>
+      <webElementGuid>155655c0-7be9-42d2-8089-bb89cfc670f6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Light theme</value>
+      <webElementGuid>382eb113-82c1-4db5-9ce8-8eedb010472c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;contentWrapper&quot;)/ytd-multi-page-menu-renderer[@class=&quot;style-scope ytd-popup-container&quot;]/div[@id=&quot;submenu&quot;]/ytd-multi-page-menu-renderer[@class=&quot;style-scope ytd-multi-page-menu-renderer&quot;]/div[@id=&quot;container&quot;]/div[@id=&quot;sections&quot;]/yt-multi-page-menu-section-renderer[@class=&quot;style-scope ytd-multi-page-menu-renderer&quot;]/div[@id=&quot;items&quot;]/ytd-compact-link-renderer[@class=&quot;style-scope yt-multi-page-menu-section-renderer&quot;]/a[@id=&quot;endpoint&quot;]/tp-yt-paper-item[@class=&quot;style-scope ytd-compact-link-renderer&quot;]/div[@id=&quot;primary-text-container&quot;]/yt-formatted-string[@id=&quot;label&quot;]</value>
+      <webElementGuid>2ddaca58-000d-47fb-85f4-93a353fccfb6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//yt-formatted-string[@id='label'])[11]</value>
+      <webElementGuid>b41ca4ab-98d9-49e5-ba57-d5d15a3cc3f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//div[@id='primary-text-container']/yt-formatted-string)[21]</value>
+      <webElementGuid>f2956315-9408-496b-81a3-e12873def61d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dark theme'])[1]/following::yt-formatted-string[3]</value>
+      <webElementGuid>2ddaebb2-e701-4c27-a3c4-f1a785a5c4ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Use device theme'])[1]/following::yt-formatted-string[6]</value>
+      <webElementGuid>0e412b51-bb3f-4d99-8b1a-d7cbaa1c02f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Light theme']/parent::*</value>
+      <webElementGuid>301a91fc-18fe-4ea8-8335-b823ff64f807</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/ytd-multi-page-menu-renderer/div[3]/div/yt-multi-page-menu-section-renderer/div[2]/ytd-compact-link-renderer[3]/a/tp-yt-paper-item/div[2]/yt-formatted-string</value>
+      <webElementGuid>58df71db-693a-4ac4-94ff-124dae967030</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//yt-formatted-string[@id = 'label' and (text() = 'Light theme' or . = 'Light theme')]</value>
+      <webElementGuid>d913addb-3454-4909-904d-004a8b237167</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

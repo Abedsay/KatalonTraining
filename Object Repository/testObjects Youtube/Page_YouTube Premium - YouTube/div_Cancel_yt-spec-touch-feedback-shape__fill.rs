@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Cancel_yt-spec-touch-feedback-shape__fill</name>
+   <tag></tag>
+   <elementGuidId>e3291ecc-5623-48dc-bd03-7622229a6b6d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='bottom-bar']/yt-flow-bottom-bar-renderer/button-view-model/button/yt-touch-feedback-shape/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.yt-spec-button-shape-next.yt-spec-button-shape-next--tonal.yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--size-l.yt-spec-button-shape-next--enable-backdrop-filter-experiment > yt-touch-feedback-shape.yt-spec-touch-feedback-shape.yt-spec-touch-feedback-shape--touch-response > div.yt-spec-touch-feedback-shape__fill</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Cancel&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>663f35ef-4554-4b61-93d8-a5fbf2173709</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>yt-spec-touch-feedback-shape__fill</value>
+      <webElementGuid>54982973-07c2-4226-a32c-6f4084fbaf53</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;bottom-bar&quot;)/yt-flow-bottom-bar-renderer[@class=&quot;yt-flow-bottom-bar-renderer style-scope ytd-flow-step-renderer yt-flow-bottom-bar-renderer--flow-bottom-bar-button-layout-style-justify-end&quot;]/button-view-model[@class=&quot;ytSpecButtonViewModelHost yt-flow-bottom-bar-renderer__flow-bottom-bar-secondary-button yt-flow-bottom-bar-renderer__flow-bottom-bar-button yt-flow-bottom-bar-renderer--flow-bottom-bar-button-layout-style-justify-end&quot;]/button[@class=&quot;yt-spec-button-shape-next yt-spec-button-shape-next--tonal yt-spec-button-shape-next--call-to-action yt-spec-button-shape-next--size-l yt-spec-button-shape-next--enable-backdrop-filter-experiment&quot;]/yt-touch-feedback-shape[@class=&quot;yt-spec-touch-feedback-shape yt-spec-touch-feedback-shape--touch-response&quot;]/div[@class=&quot;yt-spec-touch-feedback-shape__fill&quot;]</value>
+      <webElementGuid>f5cace8f-1c7c-48a4-87f9-e9cc8e789e42</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='bottom-bar']/yt-flow-bottom-bar-renderer/button-view-model/button/yt-touch-feedback-shape/div[2]</value>
+      <webElementGuid>7391673e-0aa5-454d-afd4-f3403d472e67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//yt-flow-bottom-bar-renderer/button-view-model/button/yt-touch-feedback-shape/div[2]</value>
+      <webElementGuid>ca34fa39-55d8-4d5f-840b-d9bbc1daba17</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

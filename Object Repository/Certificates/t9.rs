@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t9</name>
+   <tag></tag>
+   <elementGuidId>ae0d3880-2e16-4c31-a395-a493ccf861e8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>dsadsa</value>
+      <webElementGuid>a1cfd7be-2785-4da5-8d01-22615b017f02</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

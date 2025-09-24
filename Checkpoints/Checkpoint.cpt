@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkpoint>
+   <description></description>
+   <name>Checkpoint</name>
+   <tag></tag>
+   <db-source-info>
+      <is-from-test-data>false</is-from-test-data>
+      <source-url>jdbc:mysql://localhost:3308/samplkatalon</source-url>
+      <source-type>DBData</source-type>
+      <is-using-global-db-setting>false</is-using-global-db-setting>
+      <is-secure-user-account>true</is-secure-user-account>
+      <user>root</user>
+      <password></password>
+      <query><![CDATA[select * from cities]]></query>
+      <driverClassName>com.mysql.cj.jdbc.Driver</driverClassName>
+      <connectionProperties/>
+   </db-source-info>
+   <taken-date>2025-09-17T15:24:39.212+03:00</taken-date>
+   <column-names>
+      <column-name>city</column-name>
+      <column-name>expectedResult</column-name>
+   </column-names>
+   <checkpoint-data><![CDATA[[
+  [
+    {
+      "value": "Atlanta",
+      "checked": true
+    },
+    {
+      "value": "homes in Atlanta",
+      "checked": true
+    }
+  ],
+  [
+    {
+      "value": "Beirut",
+      "checked": true
+    },
+    {
+      "value": "homes in Beirut",
+      "checked": true
+    }
+  ],
+  [
+    {
+      "value": "Tripoli",
+      "checked": true
+    },
+    {
+      "value": "homes in Tripoli",
+      "checked": true
+    }
+  ]
+]]]></checkpoint-data>
+</checkpoint>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Download videos to watch later when you_00e421</name>
+   <tag></tag>
+   <elementGuidId>21590a21-6f08-4b30-ac99-a38d9072645d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div[3]/ytm-lp-small-feature-section-view-model/div/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytm-lp-small-feature-section-view-model >> internal:has-text=&quot;Background play so you can watch while using other apps or with your screen lock&quot;i >> img</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>8d611032-240b-4b82-8619-b9f0d6e5d34d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded</value>
+      <webElementGuid>239820fc-c400-4483-b177-08bdf0d26677</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_PictureInPicture_dark_phone_200x255.webp</value>
+      <webElementGuid>826e194d-9919-461d-84fc-64c1cf4885ea</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-browse[@class=&quot;style-scope ytd-page-manager&quot;]/ytd-two-column-browse-results-renderer[@class=&quot;style-scope ytd-browse grid grid-disabled&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-browse-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/yt-section-group-view-model[1]/div[@class=&quot;yt-lp-section-group-view-model&quot;]/div[@class=&quot;yt-lp-section-group-view-model__lp-section-group&quot;]/ytm-lp-small-feature-section-group-view-model[1]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeaturesContainer&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeatureContainer&quot;]/ytm-lp-small-feature-section-view-model[@class=&quot;ytmLpSmallFeatureSectionViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionViewModelFeatureImageContainer&quot;]/img[@class=&quot;ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded&quot;]</value>
+      <webElementGuid>61ebc8a9-6ac3-4717-9f6c-00c8a7b60093</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div[3]/ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>a3e3dabc-b583-4f8d-9380-306860ae7242</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[contains(@src,'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_PictureInPicture_dark_phone_200x255.webp')]</value>
+      <webElementGuid>1fd43eae-d35a-471e-a4ca-a60a7aeb4745</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>e45c0ef3-1fef-4a2f-8975-541ebc968188</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_PictureInPicture_dark_phone_200x255.webp']</value>
+      <webElementGuid>e85260cb-1edf-41da-8f98-3a73c7b13ddd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

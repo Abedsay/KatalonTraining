@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Send feedback_yt-spec-touch-feedback-sh_246ec2</name>
+   <tag></tag>
+   <elementGuidId>16eb7ed9-14be-4cd1-b87d-93d4823ac769</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ytd-button-renderer[@id='back-button']/yt-button-shape/button/yt-touch-feedback-shape/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.yt-spec-button-shape-next.yt-spec-button-shape-next--text.yt-spec-button-shape-next--mono.yt-spec-button-shape-next--size-m.yt-spec-button-shape-next--icon-only-default.yt-spec-button-shape-next--enable-backdrop-filter-experiment > yt-touch-feedback-shape.yt-spec-touch-feedback-shape.yt-spec-touch-feedback-shape--touch-response > div.yt-spec-touch-feedback-shape__fill</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Back&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>5b6719c7-a609-4e8b-93be-ddc1535853b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>yt-spec-touch-feedback-shape__fill</value>
+      <webElementGuid>c6ebdee2-1e28-4198-9cd3-485f650095df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;contentWrapper&quot;)/ytd-multi-page-menu-renderer[@class=&quot;style-scope ytd-popup-container&quot;]/div[@id=&quot;submenu&quot;]/ytd-multi-page-menu-renderer[@class=&quot;style-scope ytd-multi-page-menu-renderer&quot;]/div[@id=&quot;header&quot;]/ytd-simple-menu-header-renderer[@class=&quot;style-scope ytd-multi-page-menu-renderer&quot;]/ytd-button-renderer[@id=&quot;back-button&quot;]/yt-button-shape[1]/button[@class=&quot;yt-spec-button-shape-next yt-spec-button-shape-next--text yt-spec-button-shape-next--mono yt-spec-button-shape-next--size-m yt-spec-button-shape-next--icon-only-default yt-spec-button-shape-next--enable-backdrop-filter-experiment&quot;]/yt-touch-feedback-shape[@class=&quot;yt-spec-touch-feedback-shape yt-spec-touch-feedback-shape--touch-response&quot;]/div[@class=&quot;yt-spec-touch-feedback-shape__fill&quot;]</value>
+      <webElementGuid>7bc42302-b6a6-4a9b-8edc-b7bbdb87f9d2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ytd-button-renderer[@id='back-button']/yt-button-shape/button/yt-touch-feedback-shape/div[2]</value>
+      <webElementGuid>03ad808a-6a58-4780-811c-0dc5c5510c23</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-simple-menu-header-renderer/ytd-button-renderer/yt-button-shape/button/yt-touch-feedback-shape/div[2]</value>
+      <webElementGuid>a976134e-3338-442c-8ed1-6c295de89214</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t11</name>
+   <tag></tag>
+   <elementGuidId>2bd5cea5-7172-43d8-b53f-0c8bbb80e66f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>asdadasaa</value>
+      <webElementGuid>2b32a780-c79e-45f6-9554-fea31560caa6</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>yt-formatted-string_English_label</name>
+   <tag></tag>
+   <elementGuidId>c5fa2222-047a-471b-927f-dcb296cfbf9e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//yt-formatted-string[@id='label'])[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Restricted Mode: Off&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>yt-formatted-string</value>
+      <webElementGuid>a53c28ff-d238-4192-b9bd-6033e506c82c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>4a08a06a-5542-41d1-9e3d-aacf23bbdaf1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>style-scope ytd-compact-link-renderer</value>
+      <webElementGuid>d77b7789-e5bf-46f7-ac0f-8193da7b6fdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Restricted Mode: Off</value>
+      <webElementGuid>c7a1a22c-d621-4b89-b1ad-c598fd270fa8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;contentWrapper&quot;)/ytd-multi-page-menu-renderer[@class=&quot;style-scope ytd-popup-container&quot;]/div[@id=&quot;container&quot;]/div[@id=&quot;sections&quot;]/yt-multi-page-menu-section-renderer[@class=&quot;style-scope ytd-multi-page-menu-renderer&quot;]/div[@id=&quot;items&quot;]/ytd-compact-link-renderer[@class=&quot;style-scope yt-multi-page-menu-section-renderer&quot;]/a[@id=&quot;endpoint&quot;]/tp-yt-paper-item[@class=&quot;style-scope ytd-compact-link-renderer&quot;]/div[@id=&quot;primary-text-container&quot;]/yt-formatted-string[@id=&quot;label&quot;]</value>
+      <webElementGuid>dc0d8370-edb5-4eb2-9c5f-25485a949897</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//yt-formatted-string[@id='label'])[3]</value>
+      <webElementGuid>d3a836b1-c4a4-4a2f-b154-89ca03e442c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>(//div[@id='primary-text-container']/yt-formatted-string)[5]</value>
+      <webElementGuid>3a30c32c-8dee-4a2d-a072-4f18d3bbf1f3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='English'])[1]/following::yt-formatted-string[2]</value>
+      <webElementGuid>caa1ddb4-fdd2-4c26-8dcf-5a6a7dccf52b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Language:'])[1]/following::yt-formatted-string[3]</value>
+      <webElementGuid>f3d8d746-bba4-4118-8bd5-a1e23d921a2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Location:'])[1]/preceding::yt-formatted-string[3]</value>
+      <webElementGuid>eb52b053-0dd8-4a9e-82cc-f7ed6b39cf77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lebanon'])[1]/preceding::yt-formatted-string[4]</value>
+      <webElementGuid>a7f113ec-3001-4f48-963f-df0b1b1af90c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Restricted Mode: Off']/parent::*</value>
+      <webElementGuid>466e2b8c-49f9-4163-8cc1-401a841e0f3a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-compact-link-renderer[3]/a/tp-yt-paper-item/div[2]/yt-formatted-string</value>
+      <webElementGuid>329af0a5-6751-4114-8d76-c541107a1efb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//yt-formatted-string[@id = 'label' and (text() = 'Restricted Mode: Off' or . = 'Restricted Mode: Off')]</value>
+      <webElementGuid>44c76a22-86df-4f80-b6ac-a382402a4be7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

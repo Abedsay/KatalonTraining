@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Restrictions apply_ytCoreImageHost ytCo_a807ec</name>
+   <tag></tag>
+   <elementGuidId>6791cb83-65f0-4d19-9c48-9e6ba1327b11</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div/ytm-lp-small-feature-section-view-model/div/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.ytmLpSmallFeatureSectionViewModelFeatureImageContainer > img.ytCoreImageHost.ytCoreImageFillParentHeight.ytCoreImageFillParentWidth.ytCoreImageContentModeScaleAspectFit.ytCoreImageLoaded</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytm-lp-small-feature-section-view-model >> internal:has-text=&quot;Ad-free so you can immerse in your favorite videos without interruption&quot;i >> img</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>c0eb4ab8-113b-48a8-b5a1-5079892bdc4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded</value>
+      <webElementGuid>f992f5c0-9829-415e-8bec-06c2030c0544</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_Ad-free_dark_phone_200x148.webp</value>
+      <webElementGuid>0cb7ef23-23d1-481a-a682-de82e27adb33</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-browse[@class=&quot;style-scope ytd-page-manager&quot;]/ytd-two-column-browse-results-renderer[@class=&quot;style-scope ytd-browse grid grid-disabled&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-browse-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/yt-section-group-view-model[1]/div[@class=&quot;yt-lp-section-group-view-model&quot;]/div[@class=&quot;yt-lp-section-group-view-model__lp-section-group&quot;]/ytm-lp-small-feature-section-group-view-model[1]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeaturesContainer&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeatureContainer&quot;]/ytm-lp-small-feature-section-view-model[@class=&quot;ytmLpSmallFeatureSectionViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionViewModelFeatureImageContainer&quot;]/img[@class=&quot;ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded&quot;]</value>
+      <webElementGuid>0e3de333-2143-4707-8598-afc4739e648d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div/ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>1cd56ac2-cc57-4ee6-8cd7-4c974f1d6fb0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[contains(@src,'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_Ad-free_dark_phone_200x148.webp')]</value>
+      <webElementGuid>134f0fd9-a545-4327-8a57-9222eeb463d3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>3aab3025-b5f9-4a3f-a953-023afe338054</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_Ad-free_dark_phone_200x148.webp']</value>
+      <webElementGuid>13580f22-4971-46a6-b9c6-dad250dc60e7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

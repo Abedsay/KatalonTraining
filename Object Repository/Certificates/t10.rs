@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t10</name>
+   <tag></tag>
+   <elementGuidId>3200cf61-00a5-425d-b4a0-b6c6e5817122</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>aa</value>
+      <webElementGuid>b45fecaa-5699-4dc7-968d-25d2a4f494a4</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

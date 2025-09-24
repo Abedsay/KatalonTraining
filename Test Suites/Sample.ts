@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Sample</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>cc30b462-4f1b-4226-990b-7754e0ff22e9</testSuiteGuid>
+   <testCaseLink>
+      <guid>c89c314a-f7b7-4ef7-a8b4-12167274c1e9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Data Driven/airbnb automation</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>526006c6-6c14-4f4f-bdb3-bfff6c74137a</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/cities</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>526006c6-6c14-4f4f-bdb3-bfff6c74137a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>city</value>
+         <variableId>e0265bf2-73df-4f45-b917-8a587f11ed3e</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>526006c6-6c14-4f4f-bdb3-bfff6c74137a</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>result</value>
+         <variableId>b338a781-91c1-4946-a16a-b6c5978a7542</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

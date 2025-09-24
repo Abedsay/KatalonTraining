@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t16</name>
+   <tag></tag>
+   <elementGuidId>5d1cbabb-ee21-4d76-ae64-1f959fe36b64</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>sadwads</value>
+      <webElementGuid>58848753-d4ca-4666-b6a1-453aad991e93</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

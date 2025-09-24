@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Background play so you can watch while _bb1f0c</name>
+   <tag></tag>
+   <elementGuidId>613d8645-860c-4635-a6f1-d82b614c05d6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div[4]/ytm-lp-small-feature-section-view-model/div/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>ytm-lp-small-feature-section-view-model >> internal:has-text=&quot;Stream all the music you want to hear, ad-free on the YouTube Music app&quot;i >> img</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>03c231d5-0b56-421a-9ecb-5c57497d01fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded</value>
+      <webElementGuid>95e3af10-36ff-4eed-ac0a-e008bf69f766</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_UnlimitedMusic_dark_phone_200x168.webp</value>
+      <webElementGuid>914f7a6f-46fe-4cbb-8de7-c02a58274569</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;page-manager&quot;)/ytd-browse[@class=&quot;style-scope ytd-page-manager&quot;]/ytd-two-column-browse-results-renderer[@class=&quot;style-scope ytd-browse grid grid-disabled&quot;]/div[@id=&quot;primary&quot;]/ytd-section-list-renderer[@class=&quot;style-scope ytd-two-column-browse-results-renderer&quot;]/div[@id=&quot;contents&quot;]/ytd-item-section-renderer[@class=&quot;style-scope ytd-section-list-renderer&quot;]/div[@id=&quot;contents&quot;]/yt-section-group-view-model[1]/div[@class=&quot;yt-lp-section-group-view-model&quot;]/div[@class=&quot;yt-lp-section-group-view-model__lp-section-group&quot;]/ytm-lp-small-feature-section-group-view-model[1]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeaturesContainer&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionGroupViewModelSmallFeatureContainer&quot;]/ytm-lp-small-feature-section-view-model[@class=&quot;ytmLpSmallFeatureSectionViewModelHost&quot;]/div[@class=&quot;ytmLpSmallFeatureSectionViewModelFeatureImageContainer&quot;]/img[@class=&quot;ytCoreImageHost ytCoreImageFillParentHeight ytCoreImageFillParentWidth ytCoreImageContentModeScaleAspectFit ytCoreImageLoaded&quot;]</value>
+      <webElementGuid>1c618ffd-b4ac-42eb-af38-b411f27b73d1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='contents']/yt-section-group-view-model/div/div/ytm-lp-small-feature-section-group-view-model/div/div/div[4]/ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>bd72df51-d37e-406d-bb84-55f308947a30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[contains(@src,'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_UnlimitedMusic_dark_phone_200x168.webp')]</value>
+      <webElementGuid>89d3844d-de4c-4078-8121-4f83b7569a7d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/ytm-lp-small-feature-section-view-model/div/img</value>
+      <webElementGuid>8e3072f1-f8f7-4322-9f71-95911a910a0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = 'https://www.gstatic.com/youtube/img/promos/growth/premium_lp2_small_feature_UnlimitedMusic_dark_phone_200x168.webp']</value>
+      <webElementGuid>dba615d3-c802-4db9-8a06-ca25f45aa6f0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t6</name>
+   <tag></tag>
+   <elementGuidId>97e07755-fe1d-4336-a28e-d13b47df2f64</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>asaa</value>
+      <webElementGuid>0ca04194-6c1b-4c87-9d2b-8d4c924310fd</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

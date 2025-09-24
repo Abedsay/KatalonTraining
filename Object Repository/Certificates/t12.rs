@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>t12</name>
+   <tag></tag>
+   <elementGuidId>6e19b4eb-7b7c-4715-82ef-e2fda5d896b8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>adssaa</value>
+      <webElementGuid>7317a917-fa46-48c8-b3bb-df739a5b5aaf</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

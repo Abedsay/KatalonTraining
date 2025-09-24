@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Now youll see one price for your tri_33d7d6</name>
+   <tag></tag>
+   <elementGuidId>db229fbf-369e-4bf2-8a89-a62a3b9e2c4f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//button[@type='button'])[103]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button.l1ovpqvx.atm_1he2i46_1k8pnbi_10saat9.atm_yxpdqi_1pv6nv4_10saat9.atm_1a0hdzc_w1h1e8_10saat9.atm_2bu6ew_929bqk_10saat9.atm_12oyo1u_73u7pn_10saat9.atm_fiaz40_1etamxe_10saat9.b1yncvrf.atm_9j_tlke0l.atm_9s_1o8liyq.atm_gi_idpfg4.atm_mk_h2mmj6.atm_r3_1h6ojuz.atm_rd_glywfm.atm_70_5j5alw.atm_tl_1gw4zv3.atm_9j_13gfvf7_1o5j5ji.c1ngjq4a.atm_bx_48h72j.atm_c8_2x1prs.atm_g3_1jbyh58.atm_fr_11a07z3.atm_cs_10d11i2.atm_5j_t09oo2.atm_kd_glywfm.atm_uc_1lizyuv.atm_r2_1j28jx2.atm_jb_1fkumsa.atm_3f_glywfm.atm_26_18sdevw.atm_7l_1v2u014.atm_8w_1t7jgwy.atm_uc_glywfm__1rrf6b5.atm_kd_glywfm_1w3cfyq.atm_uc_aaiy6o_1w3cfyq.atm_70_1b8lkes_1w3cfyq.atm_3f_glywfm_e4a3ld.atm_l8_idpfg4_e4a3ld.atm_gi_idpfg4_e4a3ld.atm_3f_glywfm_1r4qscq.atm_kd_glywfm_6y7yyg.atm_uc_glywfm_1w3cfyq_1rrf6b5.atm_tr_18md41p_csw3t1.atm_k4_kb7nvz_1o5j5ji.atm_3f_glywfm_1nos8r_uv4tnr.atm_26_wcf0q_1nos8r_uv4tnr.atm_3f_glywfm_4fughm_uv4tnr.atm_26_4ccpr2_4fughm_uv4tnr.atm_7l_1v2u014_4fughm_uv4tnr.atm_3f_glywfm_csw3t1.atm_26_wcf0q_csw3t1.atm_7l_1v2u014_csw3t1.atm_7l_1v2u014_pfnrn2.atm_7l_1v2u014_1nos8r.atm_3f_glywfm_1o5j5ji.atm_26_4ccpr2_1o5j5ji.atm_7l_1v2u014_1o5j5ji.f7s5o9q.atm_vy_1osqo2v.cu3oh41.atm_h3_idpfg4.atm_gq_exct8b.atm_l8_vqrj7l.atm_j3_j4tbyo.atm_e2_fyhuej.atm_h3_exct8b__oggzyc.atm_j3_1gj3o2a__oggzyc.atm_gq_1tcgj5g__oggzyc.dir.dir-ltr</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Got it&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>69e1a236-7627-40e4-b974-a732c5f04471</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8a33bd9c-4031-41c0-b861-7a27de313fdc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>l1ovpqvx atm_1he2i46_1k8pnbi_10saat9 atm_yxpdqi_1pv6nv4_10saat9 atm_1a0hdzc_w1h1e8_10saat9 atm_2bu6ew_929bqk_10saat9 atm_12oyo1u_73u7pn_10saat9 atm_fiaz40_1etamxe_10saat9 b1yncvrf atm_9j_tlke0l atm_9s_1o8liyq atm_gi_idpfg4 atm_mk_h2mmj6 atm_r3_1h6ojuz atm_rd_glywfm atm_70_5j5alw atm_tl_1gw4zv3 atm_9j_13gfvf7_1o5j5ji c1ngjq4a atm_bx_48h72j atm_c8_2x1prs atm_g3_1jbyh58 atm_fr_11a07z3 atm_cs_10d11i2 atm_5j_t09oo2 atm_kd_glywfm atm_uc_1lizyuv atm_r2_1j28jx2 atm_jb_1fkumsa atm_3f_glywfm atm_26_18sdevw atm_7l_1v2u014 atm_8w_1t7jgwy atm_uc_glywfm__1rrf6b5 atm_kd_glywfm_1w3cfyq atm_uc_aaiy6o_1w3cfyq atm_70_1b8lkes_1w3cfyq atm_3f_glywfm_e4a3ld atm_l8_idpfg4_e4a3ld atm_gi_idpfg4_e4a3ld atm_3f_glywfm_1r4qscq atm_kd_glywfm_6y7yyg atm_uc_glywfm_1w3cfyq_1rrf6b5 atm_tr_18md41p_csw3t1 atm_k4_kb7nvz_1o5j5ji atm_3f_glywfm_1nos8r_uv4tnr atm_26_wcf0q_1nos8r_uv4tnr atm_3f_glywfm_4fughm_uv4tnr atm_26_4ccpr2_4fughm_uv4tnr atm_7l_1v2u014_4fughm_uv4tnr atm_3f_glywfm_csw3t1 atm_26_wcf0q_csw3t1 atm_7l_1v2u014_csw3t1 atm_7l_1v2u014_pfnrn2 atm_7l_1v2u014_1nos8r atm_3f_glywfm_1o5j5ji atm_26_4ccpr2_1o5j5ji atm_7l_1v2u014_1o5j5ji f7s5o9q atm_vy_1osqo2v cu3oh41 atm_h3_idpfg4 atm_gq_exct8b atm_l8_vqrj7l atm_j3_j4tbyo atm_e2_fyhuej atm_h3_exct8b__oggzyc atm_j3_1gj3o2a__oggzyc atm_gq_1tcgj5g__oggzyc dir dir-ltr</value>
+      <webElementGuid>ebea10ef-e893-468a-a565-461ca792f06f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Got it</value>
+      <webElementGuid>8c17f532-5732-49ff-bd8c-5028ec41e68f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;scrollbar-gutter dir native vz2oe5x v1koiow6 vrbhsjc vgue9iu vyb6402&quot;]/body[@class=&quot;with-new-header&quot;]/div[9]/div[1]/div[@class=&quot;t1bgcr6e  cjz5kiq&quot;]/section[1]/div[@class=&quot;cm8f9sw atm_wq_z68epy atm_mk_1n9t6rb atm_tk_idpfg4 atm_n3_idpfg4 atm_6i_idpfg4 atm_fq_idpfg4 atm_iy_18ock4e atm_lo_10kf5qn atm_9s_1txwivl atm_ar_vrvcex atm_h_esu3gu atm_fc_1h6ojuz atm_iy_uat40h__js3chn atm_le_cymnp7__1138a75 atm_l8_1ylpe5n__1d8hi0p atm_h_1h6ojuz__1d8hi0p c19viijc atm_9s_1txwivl__1ldigyt atm_h_1h6ojuz__1ldigyt co7fkqy atm_l8_idpfg4_vagkz0_2ygr2h dir dir-ltr&quot;]/div[@class=&quot;p1psejvv atm_9s_1bgihbq dir dir-ltr&quot;]/div[@class=&quot;p1psejvv atm_9s_1bgihbq dir dir-ltr&quot;]/div[@class=&quot;d1jss5zu atm_ks_zryt35 atm_mk_h2mmj6 atm_26_1qwqy05 atm_vy_auwlz6 atm_j3_auwlz6 atm_iy_1osqo2v atm_9s_1txwivl atm_ar_1bp4okc atm_70_rgs8xj atm_6a_18em6z3 atm_6c_18em6z3 atm_1wn1q82_btfdgi atm_16_kb7nvz atm_12_1hrf63d atm_1c_7a3wv atm_1k_10p890i atm_y_1tad3g6 atm_tw_uaqxkr atm_im2n7a_1osqo2v atm_189k8xb_1osqo2v atm_l1_1wugsn5 atm_ks_15vqwwr__1yj3dog atm_kd_glywfm_pfnrn2 atm_vy_1osqo2v__oggzyc atm_5j_18em6z3__oggzyc atm_16_kb7nvz__oggzyc atm_12_1hrf63d__oggzyc atm_1c_buyt03__oggzyc atm_y_vegxqt__oggzyc atm_1k_so3mv5__oggzyc atm_tw_uaqxkr__oggzyc atm_im2n7a_n7od8j__oggzyc atm_189k8xb_n7od8j__oggzyc atm_1c_jvznwj__1rrf6b5 atm_y_t0utr__1rrf6b5 atm_1k_1ar7sfh__1rrf6b5 atm_j3_4u42zs__oggzyc d1dyun1j atm_jb_1m8piqu__1ldigyt atm_6c_kitwna__1ldigyt atm_6a_kitwna__1ldigyt atm_45_kitwna__1ldigyt atm_43_kitwna__1ldigyt dh2oef3 atm_e2_1osqo2v_vagkz0_2ygr2h atm_vy_1osqo2v_vagkz0_2ygr2h atm_j3_1osqo2v_vagkz0_2ygr2h atm_5j_idpfg4_vagkz0_2ygr2h atm_gz_1fgafaw_vagkz0_2ygr2h atm_h0_i3vgjb_vagkz0_2ygr2h atm_lk_3ladnm_vagkz0_2ygr2h atm_ll_fk2qd9_vagkz0_2ygr2h dh13ejj dir dir-ltr&quot;]/div[@class=&quot;c1qme1pd atm_9s_1txwivl atm_ar_1bp4okc atm_h_1h6ojuz fajtpdg atm_2d_9rdmi7 atm_ks_15vqwwr dir dir-ltr&quot;]/div[@class=&quot;mlb0h56 atm_2d_9rdmi7 dir dir-ltr&quot;]/div[@class=&quot;czec8r4 atm_9s_1txwivl atm_ar_1bp4okc atm_h_1h6ojuz atm_r3_1h6ojuz atm_fc_1h6ojuz dir dir-ltr&quot;]/button[@class=&quot;l1ovpqvx atm_1he2i46_1k8pnbi_10saat9 atm_yxpdqi_1pv6nv4_10saat9 atm_1a0hdzc_w1h1e8_10saat9 atm_2bu6ew_929bqk_10saat9 atm_12oyo1u_73u7pn_10saat9 atm_fiaz40_1etamxe_10saat9 b1yncvrf atm_9j_tlke0l atm_9s_1o8liyq atm_gi_idpfg4 atm_mk_h2mmj6 atm_r3_1h6ojuz atm_rd_glywfm atm_70_5j5alw atm_tl_1gw4zv3 atm_9j_13gfvf7_1o5j5ji c1ngjq4a atm_bx_48h72j atm_c8_2x1prs atm_g3_1jbyh58 atm_fr_11a07z3 atm_cs_10d11i2 atm_5j_t09oo2 atm_kd_glywfm atm_uc_1lizyuv atm_r2_1j28jx2 atm_jb_1fkumsa atm_3f_glywfm atm_26_18sdevw atm_7l_1v2u014 atm_8w_1t7jgwy atm_uc_glywfm__1rrf6b5 atm_kd_glywfm_1w3cfyq atm_uc_aaiy6o_1w3cfyq atm_70_1b8lkes_1w3cfyq atm_3f_glywfm_e4a3ld atm_l8_idpfg4_e4a3ld atm_gi_idpfg4_e4a3ld atm_3f_glywfm_1r4qscq atm_kd_glywfm_6y7yyg atm_uc_glywfm_1w3cfyq_1rrf6b5 atm_tr_18md41p_csw3t1 atm_k4_kb7nvz_1o5j5ji atm_3f_glywfm_1nos8r_uv4tnr atm_26_wcf0q_1nos8r_uv4tnr atm_3f_glywfm_4fughm_uv4tnr atm_26_4ccpr2_4fughm_uv4tnr atm_7l_1v2u014_4fughm_uv4tnr atm_3f_glywfm_csw3t1 atm_26_wcf0q_csw3t1 atm_7l_1v2u014_csw3t1 atm_7l_1v2u014_pfnrn2 atm_7l_1v2u014_1nos8r atm_3f_glywfm_1o5j5ji atm_26_4ccpr2_1o5j5ji atm_7l_1v2u014_1o5j5ji f7s5o9q atm_vy_1osqo2v cu3oh41 atm_h3_idpfg4 atm_gq_exct8b atm_l8_vqrj7l atm_j3_j4tbyo atm_e2_fyhuej atm_h3_exct8b__oggzyc atm_j3_1gj3o2a__oggzyc atm_gq_1tcgj5g__oggzyc dir dir-ltr&quot;]</value>
+      <webElementGuid>551f66a8-e3d0-4dbf-b250-4b7e35e1e553</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[103]</value>
+      <webElementGuid>52c3295b-bfc2-428e-bcac-60965c2417c2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Now you’ll see one price for your trip, all fees included.'])[60]/following::button[1]</value>
+      <webElementGuid>ee0959dc-ac1e-424c-b80f-5b39c4326f8c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='.'])[1]/following::button[1]</value>
+      <webElementGuid>077869f3-fd5a-452d-9ca6-26133112b8c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Got it']/parent::*</value>
+      <webElementGuid>e8a4e608-1853-4f66-8100-11705ed0a074</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div[2]/div/button</value>
+      <webElementGuid>a3337d5a-2c04-42ff-95da-7d4e55b16888</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Got it' or . = 'Got it')]</value>
+      <webElementGuid>3199e195-638c-48ec-be2d-748bdbf6b653</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

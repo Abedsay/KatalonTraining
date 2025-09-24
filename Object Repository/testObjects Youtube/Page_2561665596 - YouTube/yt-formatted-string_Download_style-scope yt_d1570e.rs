@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>yt-formatted-string_Download_style-scope yt_d1570e</name>
+   <tag></tag>
+   <elementGuidId>0736d002-68ce-4559-b2a9-f10a85faa6ae</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tp-yt-paper-listbox[@id='items']/ytd-menu-service-item-renderer[2]/tp-yt-paper-item/yt-formatted-string</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=option[name=&quot;Share&quot;i] >> yt-formatted-string</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>yt-formatted-string</value>
+      <webElementGuid>3f47aa0e-583d-418b-af0c-475be777f995</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>style-scope ytd-menu-service-item-renderer</value>
+      <webElementGuid>390ccbc6-27ed-4760-a508-ce30f5bc6fb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Share</value>
+      <webElementGuid>4dc9e0f0-e4d4-4170-9101-fd4c63242b63</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;contentWrapper&quot;)/ytd-menu-popup-renderer[@class=&quot;style-scope ytd-popup-container&quot;]/tp-yt-paper-listbox[@id=&quot;items&quot;]/ytd-menu-service-item-renderer[@class=&quot;style-scope ytd-menu-popup-renderer&quot;]/tp-yt-paper-item[@class=&quot;style-scope ytd-menu-service-item-renderer&quot;]/yt-formatted-string[@class=&quot;style-scope ytd-menu-service-item-renderer&quot;]</value>
+      <webElementGuid>81a54caa-6ada-4ecc-8e77-fd4019abfa14</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//tp-yt-paper-listbox[@id='items']/ytd-menu-service-item-renderer[2]/tp-yt-paper-item/yt-formatted-string</value>
+      <webElementGuid>bb908a18-5fd1-4b32-bdb6-e0a8240fe9c6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Download'])[1]/following::yt-formatted-string[2]</value>
+      <webElementGuid>5e42e11d-8fdf-4c85-83ad-7bb3d0b0ac92</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Add to queue'])[1]/following::yt-formatted-string[3]</value>
+      <webElementGuid>7ac3bd47-aadc-4876-b63e-ded4f9c025f5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search filters'])[1]/preceding::yt-formatted-string[1]</value>
+      <webElementGuid>5747e27d-7f56-4492-bf54-cc8314e22510</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Upload date'])[1]/preceding::yt-formatted-string[2]</value>
+      <webElementGuid>844cc1ac-8969-44fa-b5ca-1af6013326e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ytd-menu-service-item-renderer[2]/tp-yt-paper-item/yt-formatted-string</value>
+      <webElementGuid>f990e3c0-1232-4fdb-80fe-bb730bb42a22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//yt-formatted-string[(text() = 'Share' or . = 'Share')]</value>
+      <webElementGuid>82c7a55d-afd3-4b46-8b7b-7241e02df0fb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
